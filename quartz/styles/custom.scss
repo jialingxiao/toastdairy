@@ -1,3 +1,1 @@
-@use "./base.scss";
-
-// put your custom CSS here!
+/* 日报定制样式 — 金色衬线风格 */   :root {   --accent-gold: #B8882A; }   /* 文章标题用衬线字体 */ h1, h2 {   font-family: Georgia, serif;   font-weight: normal; }   /* 文章标题下金色分割线 */ h1 {   border-bottom: 2px solid #1A1A1A;   padding-bottom: 12px; }   /* 引用块改为金色左边线 */ blockquote {   border-left: 3px solid #B8882A;   background: #FDF8F0; }   /* 链接颜色改为金色 */ a {   color: #B8882A !important; }
